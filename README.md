@@ -173,7 +173,7 @@ account. Before the first release:
 
 For each release, update the version in `pyproject.toml` and
 `src/refinekey/__init__.py`, commit and push it, then create and push a matching
-tag, for example `v0.6.0`. The workflow checks the tag against the project
+tag, for example `v1.0.0`. The workflow checks the tag against the project
 version and publishes the built distributions to PyPI only after lint, tests,
 and package checks pass. PyPI Trusted Publishing uses GitHub's short-lived
 identity tokens; no PyPI API token is needed. A published PyPI version cannot
