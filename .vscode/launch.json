@@ -1,0 +1,41 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "RefineKey: Daemon",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "refinekey",
+      "args": ["--config", "${workspaceFolder}/config/config.toml"],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src"
+      }
+    },
+    {
+      "name": "RefineKey: Daemon (Dry Run)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "refinekey",
+      "args": ["--config", "${workspaceFolder}/config/config.toml", "--dry-run"],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src"
+      }
+    },
+    {
+      "name": "RefineKey: Tests",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["-q"],
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# Copy this file to %APPDATA%\RefineKey\config.toml, or run:
+# refinekey copy-config
+
+# API Key configuration:
+# - OPENAI_API_KEY environment variable (preferred)
+# - OR [openai] section with api_key
+# - OR [service] section for custom endpoints (see below)
+
+[menu]
+# Opens a contextual menu containing every entry that has a name.
+hotkey = "<ctrl>+<alt>+m"
+
+[[entries]]
+name = "Improve writing"
+hotkey = "<ctrl>+<alt>+r"
+prompt = """
+Improve the supplied text. Correct spelling, grammar, and punctuation; improve
+awkward or unclear wording; and rephrase only when needed for clarity. Preserve
+its meaning, original language, paragraph structure, line breaks, approximate
+tone, and formality. Do not add information. Return only the resulting text,
+with no explanation, quotation marks, markdown fences, or introduction.
+"""
+
+[[entries]]
+name = "Make concise"
+prompt = """
+Make the supplied text concise while preserving its meaning, language, tone,
+and important details. Return only the resulting text.
+"""
+
+[[entries]]
+# Entries may instead be shortcut-only and will not appear in the menu.
+hotkey = "<ctrl>+<alt>+t"
+prompt = "Translate the supplied text to English. Return only the translation."
+
+# Custom service configuration (for llmaas, local LLM, or other OpenAI-compatible APIs)
+# Uncomment and configure as needed:
+# [service]
+# base_url = "https://llm.example.com/llmaas/v1"
+# api_key = "your-api-key-here"
+# model = "fast"
